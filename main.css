@@ -74,6 +74,15 @@ body{
     color: white
 }
 
+.flexfamiliefoto{
+    display: flex;
+    justify-content: center;
+}
+
+.familiefoto{
+    width: 800px;
+    height: 550px;
+}
 
 
 .WieBenIk{
@@ -109,6 +118,19 @@ body{
     display: flex;
     justify-content: space-between;
     padding-top: 20px;
+}
+
+.interviewpadding{
+    padding-top: 20px;
+}
+
+.interview{
+    background-color: #5b5d59;
+    padding: 5px;
+}
+
+span{
+    font-weight: bolder;
 }
 
 .placeholderimg{
