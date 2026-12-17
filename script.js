@@ -37,3 +37,20 @@ let readingTime3 = Math.ceil(wordCount3 / 200);
 
 minuten3.innerHTML = readingTime3 + " minuten lezen";
 console.log(readingTime3);
+
+
+function acceptCookies() {
+    document.getElementById("cookiebanner").style.display = "none";
+}
+
+function refuseCookies() {
+    document.getElementById("cookietext").innerHTML = "Echt niet? Het zijn maar cookies.";
+    document.getElementById("refuse-button").style.display = "none"
+    document.getElementById("refuse-again-button").style.display = "inline-block"
+}
+
+function refuseAgain() {
+    document.getElementById("cookietext").innerHTML = "Oke dan niet!";
+    document.getElementById("refuse-again-button").style.display = "none"
+    document.getElementById("accept-button").innerHTML = "sluiten"
+}
